@@ -1,16 +1,24 @@
-# flutterapps
+# تطبيق الوصفات (Flutter)
 
-A new Flutter project.
+مشروع تدريبي بـ Flutter من ثلاث شاشات:
 
-## Getting Started
+| الملف | الشاشة |
+|---|---|
+| `main.dart` | تسجيل الدخول، وهي بداية التطبيق |
+| `recipe_page.dart` | قائمة الوصفات في بطاقات |
+| `addRecipe.dart` | نموذج إضافة وصفة |
 
-This project is a starting point for a Flutter application.
+الوصفات مكتوبة داخل الكود، ولا يوجد خادم أو قاعدة بيانات.
 
-A few resources to get you started if this is your first Flutter project:
+## التشغيل
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+يحتوي المستودع على ملفات المشروع الأساسية دون مجلدات المنصات، فأنشئ مشروعاً جديداً وانسخ الملفات إليه:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter create flutterapps
+# انسخ ملفات dart الثلاثة إلى flutterapps/lib
+cd flutterapps
+flutter run
+```
+
+يلزم Dart SDK 3.8.1 أو أحدث.
